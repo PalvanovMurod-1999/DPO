@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "2022": {
+      "url": "https://ege.hse.ru/rating/2022/91645021/all/",
+      "sha256": "ffac1a28cbcf058a063e00fed811aac86baee0122efe51593c7e28e4383e361d",
+      "object_count": 730,
+      "bvi_source_column": "Из них: без экзаменов"
+    },
+    "2023": {
+      "url": "https://ege.hse.ru/rating/2023/95405408/all/",
+      "sha256": "6d2fd35b8ff1fa41ff42b5e79e8a67409521483c1952ad8fa0fa0a86485bc3cd",
+      "object_count": 736,
+      "bvi_source_column": "Из них: без экзаменов"
+    },
+    "2024": {
+      "url": "https://ege.hse.ru/rating/2024/98607722/all/",
+      "sha256": "cff05823a8a480e5bebb089ea1be8a571a0930e5efe5ffdd502c787594ee0c2c",
+      "object_count": 718,
+      "bvi_source_column": "Из них: без экзаменов"
+    },
+    "2025": {
+      "url": "https://ege.hse.ru/rating/2025/102338950/all/",
+      "sha256": "fa4db8f8b023d8f356993f1cb90378dbb99a2159833ebe72cca8c2ed43211390",
+      "object_count": 708,
+      "bvi_source_column": "Из них: БВИ (олимпиадники), чел. 2025"
+    }
+  },
+  "transitions": {
+    "2022→2023": {
+      "base_year_rows": 730,
+      "target_year_rows": 736,
+      "eligible_budget_ge_100": 470,
+      "not_matched": 25,
+      "missing_required_after_match": 4,
+      "invalid_rows": 0,
+      "included_rows": 441,
+      "points_exclusion_flag_changed": 66
+    },
+    "2023→2024": {
+      "base_year_rows": 736,
+      "target_year_rows": 718,
+      "eligible_budget_ge_100": 466,
+      "not_matched": 11,
+      "missing_required_after_match": 10,
+      "invalid_rows": 0,
+      "included_rows": 445,
+      "points_exclusion_flag_changed": 37
+    },
+    "2024→2025": {
+      "base_year_rows": 718,
+      "target_year_rows": 708,
+      "eligible_budget_ge_100": 472,
+      "not_matched": 10,
+      "missing_required_after_match": 6,
+      "invalid_rows": 0,
+      "included_rows": 456,
+      "points_exclusion_flag_changed": 40
+    }
+  }
+}
